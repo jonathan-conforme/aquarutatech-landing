@@ -6,7 +6,7 @@ export default function Logos() {
       <Container>
         <div className="text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[var(--color-muted)]">
-            Preparado para distribuidoras de agua
+            Preparado para negocios de reparto y venta en ruta
           </p>
 
           <div className="mt-8 grid grid-cols-2 gap-6 md:grid-cols-3 lg:grid-cols-6">

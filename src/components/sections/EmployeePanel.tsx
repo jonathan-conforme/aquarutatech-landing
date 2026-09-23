@@ -17,7 +17,7 @@ const features = [
     icon: Route,
     title: "Viajes asignados",
     description:
-      "El vendedor visualiza los viajes y rutas asignadas para comenzar su jornada sin confusiones.",
+      "El vendedor o chofer visualiza los viajes y rutas asignadas para comenzar su jornada sin confusiones.",
   },
   {
     icon: Wallet,
@@ -53,9 +53,9 @@ export default function EmployeePanel() {
     >
       <Container>
         <SectionTitle
-          badge="Panel del vendedor"
+          badge="Panel del chofer / vendedor"
           title="Una aplicación pensada para el personal de reparto"
-          description="Cada vendedor dispone de un panel sencillo e intuitivo para gestionar sus viajes, registrar ventas y controlar la caja desde cualquier lugar."
+          description="Cada chofer o vendedor dispone de un panel sencillo e intuitivo para gestionar sus viajes, registrar ventas y controlar la caja desde cualquier lugar."
         />
 
         <div className="mt-16 grid items-center gap-16 lg:grid-cols-2">
@@ -128,19 +128,19 @@ export default function EmployeePanel() {
 
           <div className="flex justify-center">
 
-         
-                <Image
-                  src="/images/nueva.png"
-                  alt="Panel del vendedor de AquaRuta"
-                  width={240}
-                  height={480}
-                  quality={100}
-                  priority
-                  className="h-auto w-auto"
-              
-                />
 
-              
+            <Image
+              src="/images/nueva.png"
+              alt="AquaRutaTech"
+              width={240}
+              height={480}
+              quality={100}
+              priority
+              className="h-auto w-auto"
+
+            />
+
+
 
           </div>
 

@@ -30,8 +30,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-sm leading-6 text-slate-400">
-              Software especializado para el control de rutas, inventario de envases y cierre de caja en distribuidoras de agua purificada.
-            </p>
+            Software especializado para el control de rutas, inventario de envases/mercadería y cierre de caja en empresas de distribución y venta en ruta.    </p>
           </div>
 
           {/* Columna 2: Producto */}
@@ -62,12 +61,12 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="https://aguaruta.congresoticunesum.com/privacidad" className="hover:text-blue-400 transition-colors flex items-center gap-2">
+                <a href="https://app.aquarutatech.com/privacidad" className="hover:text-blue-400 transition-colors flex items-center gap-2">
                   <Shield size={14} /> Privacidad de datos
                 </a>
               </li>
               <li>
-                <a href="https://aguaruta.congresoticunesum.com/terminos" className="hover:text-blue-400 transition-colors flex items-center gap-2">
+                <a href="https://app.aquarutatech.com/terminos" className="hover:text-blue-400 transition-colors flex items-center gap-2">
                   <FileSpreadsheet size={14} /> Términos del servicio
                 </a>
               </li>
@@ -80,7 +79,7 @@ export default function Footer() {
               Contacto Local
             </h4>
             <p className="mt-4 text-sm text-slate-400 leading-6">
-              ¿Tienes dudas específicas sobre la integración en tu planta purificadora?
+              ¿Tienes dudas específicas sobre la integración en tu operación de reparto?
             </p>
             <div className="mt-4">
               <a
@@ -100,11 +99,9 @@ export default function Footer() {
         {/* Separador e información inferior */}
         <div className="mt-12 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <p className="text-slate-500">
-            &copy; {currentYear} AquaRuta. Todos los derechos reservados. Diseñado para distribuidoras de agua en Ecuador.
+            &copy; {currentYear} AquaRutaTech. Todos los derechos reservados. Diseñado para empresas de distribución en Ecuador.
           </p>
-          <div className="flex flex-col sm:flex-row gap-2 sm:gap-6 text-slate-500">
-            <span className="font-mono">RUC: 0953832805001</span>
-            <span className="hidden sm:inline">|</span>
+          <div className="flex flex-col sm:flex-row gap-2 sm:gap-6 text-slate-500">  
             <span>Founder: Ing. Jonathan Conforme</span>
           </div>
         </div>

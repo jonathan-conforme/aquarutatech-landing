@@ -24,7 +24,7 @@ export default function Benefits() {
         <SectionTitle
           badge="Beneficios"
           title="Más control, menos trabajo manual y mejores decisiones"
-          description="AquaRuta ayuda a las distribuidoras de agua a optimizar sus operaciones diarias, mejorar el control del negocio y ofrecer un servicio más eficiente a sus clientes."
+          description="AquaRutaTech ayuda a negocios de reparto y distribuidoras a optimizar sus operaciones diarias, eliminar las pérdidas de inventario y acelerar el cuadre de caja."
         />
 
         {/* Bento Grid Layout */}
@@ -41,7 +41,7 @@ export default function Benefits() {
                   Reportes para tomar mejores decisiones
                 </h3>
                 <p className="text-[var(--color-muted)] leading-relaxed max-w-sm">
-                  Consulta ventas, movimientos, inventario y rendimiento de tus rutas desde un solo lugar.
+                  Consulta ventas, movimientos, cargas de camiones,, inventario y rendimiento de tus rutas desde un solo lugar.
                 </p>
               </div>
               <div className="mt-12 flex items-center text-[var(--color-primary)] font-semibold group/link cursor-pointer hover:text-[var(--color-primary-hover)]">
@@ -63,7 +63,7 @@ export default function Benefits() {
                 Mayor control de las rutas de reparto
               </h3>
               <p className="text-slate-400 text-sm leading-relaxed">
-                Organiza los viajes diarios y conoce qué productos salen, regresan y se venden durante cada recorrido.
+                Organiza los recorridos diarios y conoce exactamente qué mercadería sale de bodega, qué se vende y qué regresa.
               </p>
             </div>
           </div>

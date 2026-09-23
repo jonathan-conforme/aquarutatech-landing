@@ -60,8 +60,8 @@ export default function Dashboard() {
       <Container>
         <SectionTitle
           badge="Panel de administración"
-          title="Controla toda tu distribuidora desde un único lugar"
-          description="AquaRuta ofrece un panel intuitivo donde el administrador puede supervisar clientes, rutas, inventario, ventas, compras y empleados en tiempo real."
+          title="Controla toda tu empresa de distribución desde un único lugar"
+          description="AquaRutaTech ofrece un panel intuitivo donde el administrador puede supervisar clientes, rutas, inventario, ventas, compras y choferes en tiempo real."
         />
 
         <div className="mt-16 grid items-center gap-16 lg:grid-cols-2">
@@ -89,7 +89,7 @@ export default function Dashboard() {
 
             <p className="mt-5 leading-8 text-[var(--color-muted)]">
               El panel de administración fue diseñado para propietarios
-              y administradores de distribuidoras de agua que necesitan
+              y administradores de negocios de distribución y venta en ruta que necesitan
               información clara para tomar decisiones rápidamente.
             </p>
 
@@ -134,7 +134,7 @@ export default function Dashboard() {
                 <p className="leading-7 text-[var(--color-muted)]">
                   Toda la información se mantiene organizada y disponible
                   para ayudarte a controlar las operaciones diarias de tu
-                  distribuidora de agua desde cualquier lugar.
+                  empresa de reparto desde cualquier lugar.
                 </p>
 
               </div>

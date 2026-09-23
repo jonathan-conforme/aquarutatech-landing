@@ -16,13 +16,13 @@ export default function Hero() {
           </Badge>
 
           <h1 className="mt-6 text-5xl font-bold tracking-tight text-[var(--color-foreground)] md:text-6xl">
-            Controla toda tu distribuidora de agua desde una sola plataforma
+           Controla toda tu distribuidora y venta en ruta desde una sola plataforma
           </h1>
 
           <p className="mx-auto mt-6 max-w-3xl text-xl leading-8 text-[var(--color-muted)]">
             Administra clientes, rutas, ventas, inventario, compras,
             empleados y caja con un software diseñado exclusivamente
-            para empresas distribuidoras de agua.
+            para negocios de reparto y distribución.
           </p>
 
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">

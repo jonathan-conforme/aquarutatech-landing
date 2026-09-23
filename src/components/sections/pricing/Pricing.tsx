@@ -85,7 +85,7 @@ export default function Pricing() {
 
               <p className="mt-5 leading-8 text-slate-600">
                 Muy pronto podrás activar el módulo de Facturación
-                Electrónica en cualquiera de los planes de AquaRuta.
+                Electrónica en cualquiera de los planes de AquaRutaTech.
                 Será un complemento opcional para que solamente pagues
                 si realmente lo necesitas.
               </p>
@@ -117,7 +117,7 @@ export default function Pricing() {
 
               <p className="mt-6 max-w-xs leading-7 text-sky-100">
                 Estamos trabajando para incorporar la facturación
-                electrónica directamente dentro de AquaRuta.
+                electrónica directamente dentro de AquaRutaTech.
               </p>
             </div>
           </div>

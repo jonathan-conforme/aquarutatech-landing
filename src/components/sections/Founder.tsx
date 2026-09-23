@@ -11,7 +11,7 @@ export default function Founder() {
           {/* Fila Principal: Fundador + Pilares Corporativos */}
           <div className="grid gap-12 lg:grid-cols-12 items-start">
 
-            {/* LADO IZQUIERDO: Tarjeta de Credenciales y Confianza (4 Columnas) */}
+            {/* LADO IZQUIERDO: Tarjeta de Credenciales y Confianza */}
             <div className="lg:col-span-4 bg-background rounded-xl p-6 border border-border shadow-sm flex flex-col items-center text-center">
               {/* Avatar */}
               <div className="relative flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-tr from-primary to-secondary text-white shadow-md mb-4">
@@ -25,7 +25,7 @@ export default function Founder() {
                 Ing. Jonathan Conforme
               </h3>
               <p className="text-sm font-semibold text-primary mt-1">
-                Fundador & Director de Tecnología
+                Fundador & Lead Developer
               </p>
               <p className="text-xs text-muted mt-2 max-w-[200px]">
                 Desarrollo de Software y Soporte Técnico Local
@@ -33,21 +33,21 @@ export default function Founder() {
 
               {/* Bloque de Información Oficial e Indicadores de Confianza */}
               <div className="w-full mt-6 pt-4 border-t border-border text-left space-y-4">
-                {/* RUC */}
+                {/* Formalidad Fiscal */}
                 <div className="flex items-start gap-2.5 text-xs text-muted">
                   <FileText size={16} className="text-primary shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-semibold text-slate-700 block">Información Fiscal:</span>
-                    RUC: <strong className="font-mono text-foreground">0953832805001</strong>
+                    <span className="font-semibold text-slate-700 block">Formalidad Legal:</span>
+                    RUC Activo con Facturación Electrónica autorizada por el SRI.
                   </div>
                 </div>
 
                 {/* Cobertura */}
                 <div className="flex items-start gap-2.5 text-xs text-muted">
-                  <CheckCircle2 size={16} className="text-success shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-emerald-500 shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-semibold text-slate-700 block">Cobertura Nacional:</span>
-                    Soporte Remoto para todo el Ecuador 🇪🇨
+                    <span className="font-semibold text-slate-700 block">Respaldo Directo:</span>
+                    Atención técnica local sin intermediarios ni bots extranjeros.
                   </div>
                 </div>
 
@@ -56,13 +56,13 @@ export default function Founder() {
                   <Award size={16} className="text-warning shrink-0 mt-0.5" />
                   <div>
                     <span className="font-semibold text-slate-700 block">Tecnología de Punta:</span>
-                    Versión Oficial 2026
+                    SaaS Oficial Versión 2026
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* LADO DERECHO: Carta, Misión y Visión (8 Columnas) */}
+            {/* LADO DERECHO: Carta, Misión y Visión */}
             <div className="lg:col-span-8 space-y-8">
               
               {/* Carta de Confianza */}
@@ -72,7 +72,7 @@ export default function Founder() {
                   Garantía de Confianza Profesional
                 </h4>
                 <p className="text-base text-muted leading-relaxed">
-                  Diseñé <span className="font-bold text-foreground">AquaRutaTech</span> bajo altos estándares de seguridad y eficiencia con un único propósito: digitalizar y proteger la logística de las distribuidoras en Ecuador. Aquí no tratas con sistemas extranjeros automáticos; cuentas con respaldo técnico directo, soporte en tu propio horario y una plataforma hecha a la medida de tu negocio con facturación electrónica formal.
+                  Diseñé <span className="font-bold text-foreground">AquaRutaTech</span> bajo altos estándares de seguridad y eficiencia con un único propósito: digitalizar y proteger la logística de las distribuidoras en Ecuador. Aquí no tratas con sistemas extranjeros automáticos; cuentas con respaldo técnico directo, soporte en tu propio horario y un servicio profesional que te entrega <span className="font-semibold text-foreground">factura electrónica autorizada por el SRI</span> por la contratación del software.
                 </p>
               </div>
 
@@ -89,7 +89,7 @@ export default function Founder() {
                   </div>
                   <h5 className="text-lg font-bold text-foreground">Nuestra Misión</h5>
                   <p className="mt-2 text-sm text-muted leading-relaxed">
-                    Dotar a los distribuidores de agua de herramientas tecnológicas sencillas y potentes que eliminen las pérdidas de inventario, optimicen sus rutas de viaje y automaticen sus cierres de caja diarios.
+                   Darle a los negocios de reparto y venta en ruta una herramienta sencilla que elimine las pérdidas de mercadería, ordene los recorridos de sus camiones y automatice el cuadre de caja diario de sus choferes.
                   </p>
                 </div>
 
@@ -103,7 +103,7 @@ export default function Founder() {
                   </div>
                   <h5 className="text-lg font-bold text-foreground">Nuestra Visión</h5>
                   <p className="mt-2 text-sm text-muted leading-relaxed">
-                    Convertirnos en la plataforma logística de referencia en Ecuador para la distribución de agua purificada, impulsando la formalización y el crecimiento rentable de 500 distribuidoras para el año 2030.
+                    Ser el sistema preferido en todo el Ecuador para la gestión de distribuidores y vendedores puerta a puerta, ayudando a crecer a más de 500 negocios de reparto para el año 2030.
                   </p>
                 </div>
 

@@ -17,7 +17,8 @@ export default function FAQ() {
            <SectionTitle
                     badge="Soporte"
                     title="Preguntas frecuentes"
-                    description=" ¿Tienes dudas sobre cómo AquaRuta puede ayudarte a controlar tu planta de agua? Aquí tienes las respuestas a las preguntas más comunes."
+                    description=" ¿Tienes dudas sobre cómo AquaRutaTech puede ayudarte a controlar tu negocio de reparto y distribución? Aquí tienes las respuestas a las preguntas más comunes."
+                    
                   />
           
         </div>

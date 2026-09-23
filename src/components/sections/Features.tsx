@@ -58,8 +58,8 @@ export default function Features() {
       <Container>
         <SectionTitle
           badge="Funciones principales"
-          title="Todo lo que necesita una distribuidora de agua en una sola plataforma"
-          description="AquaRuta reúne las herramientas esenciales para administrar clientes, rutas, inventario, ventas y empleados desde cualquier lugar."
+          title="Todo lo que necesita tu empresa de distribución en una sola plataforma"
+          description="AquaRutaTech reúne las herramientas esenciales para administrar clientes, rutas, inventario, ventas y choferes desde cualquier lugar."
         />
 
         <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">

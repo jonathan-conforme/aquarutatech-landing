@@ -17,12 +17,12 @@ export default function CTA() {
           <div className="relative z-10 max-w-3xl mx-auto">
             {/* Título Principal */}
             <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl">
-              ¿Listo para tomar el control de tu distribuidora de agua?
+              ¿Listo para tomar el control de tu negocio de reparto?
             </h2>
             
             {/* Subtítulo Persuasivo */}
             <p className="mx-auto mt-6 max-w-2xl text-base md:text-lg leading-relaxed text-blue-100">
-              Únete a las plantas y flotas de reparto en Ecuador que ya eliminaron las pérdidas de envases, automatizaron sus cierres de caja y optimizaron sus rutas diarias.
+              Únete a las distribuidoras y flotas de entrega en Ecuador que ya eliminaron las pérdidas de envases, automatizaron sus cierres de caja y optimizaron sus rutas diarias.
             </p>
 
             {/* Botón de Registro Principal */}

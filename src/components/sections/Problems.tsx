@@ -83,8 +83,8 @@ export default function Problems() {
       <Container>
         <SectionTitle
           badge="¿Te resulta familiar?"
-          title="Los problemas diarios de una distribuidora de agua"
-          description="AquaRuta fue creado para eliminar las tareas manuales, reducir errores y darte un mayor control sobre tu operación."
+          title="Los problemas diarios en la venta y distribución en ruta"
+          description="AquaRutaTech fue creado para eliminar las tareas manuales, reducir errores y darte un mayor control sobre tu operación."
         />
 
         <div className="mt-16 grid gap-8 md:grid-cols-2">
