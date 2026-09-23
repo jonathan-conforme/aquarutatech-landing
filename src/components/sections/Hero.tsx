@@ -1,5 +1,6 @@
 import Badge from "@/components/ui/Badge";
-import Button from "@/components/ui/Button";
+import Button, { buttonStyles } from "@/components/ui/Button";
+import clsx from "clsx";
 import Container from "@/components/ui/Container";
 import { CheckCircle2 } from "lucide-react";
 import Image from "next/image";
@@ -25,25 +26,36 @@ export default function Hero() {
           </p>
 
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-            <Button><a
-                href="https://wa.me/593980659712?text=Hola,%20quiero%20probar%20el%20Software%20AquaRutaTech.%20Me%20gustaría%20recibir%20más%20información."
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+            {/* CTA Principal -> Enlace a WhatsApp con estilo Primary */}
+            <a
+              href="https://wa.me/593980659712?text=Hola,%20quiero%20probar%20el%20Software%20AquaRutaTech.%20Me%20gustaría%20recibir%20más%20información."
+              target="_blank"
+              rel="noopener noreferrer"
+              className={clsx(
+                buttonStyles.base,
+                buttonStyles.variants.primary,
+                "w-full sm:w-auto text-center"
+              )}
+            >
               Comenzar prueba gratuita
-              </a>
-            </Button>
+            </a>
 
-            <Button variant="secondary">
-              <a href="#pricing" className="flex items-center gap-2">
-                Ver planes
-              </a>
-            </Button>
+            {/* CTA Secundario -> Enlace interno con estilo Secondary */}
+            <a
+              href="#pricing"
+              className={clsx(
+                buttonStyles.base,
+                buttonStyles.variants.secondary,
+                "w-full sm:w-auto text-center"
+              )}
+            >
+              Ver planes
+            </a>
           </div>
 
           <div className="mt-10 flex flex-wrap justify-center gap-6 text-sm text-[var(--color-muted)]">
-            <span className="flex items-center gap-1.5"> 
-            <CheckCircle2 size={14} className="text-sky-300" /> Sin tarjeta de crédito</span>
+            <span className="flex items-center gap-1.5">
+              <CheckCircle2 size={14} className="text-sky-300" /> Sin tarjeta de crédito</span>
             <span className="flex items-center gap-1.5">
               <CheckCircle2 size={14} className="text-sky-300" /> Configuración rápida</span>
             <span className="flex items-center gap-1.5">
@@ -51,15 +63,15 @@ export default function Hero() {
           </div>
 
           <Image
-                  src="/images/lapto.png"
-                  alt="Panel del vendedor de AquaRuta"
-                  width={1200}
-                  height={480}
-                  quality={100}
-                  priority
-                  className="h-auto w-auto"
+            src="/images/lapto.png"
+            alt="Panel del vendedor de AquaRutaTech"
+            width={1200}
+            height={480}
+            quality={100}
+            priority
+            className="h-auto w-auto"
 
-                />
+          />
 
         </div>
       </Container>

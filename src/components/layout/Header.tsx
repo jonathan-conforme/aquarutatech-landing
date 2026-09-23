@@ -4,9 +4,9 @@ import { useState } from "react";
 import Link from "next/link";
 import clsx from "clsx";
 import Img from "next/image";
-
 import Container from "../ui/Container";
-import Button from "../ui/Button";
+import { usePathname } from "next/navigation";
+import Button, { buttonStyles } from "@/components/ui/Button";
 
 const navigation = [
   { name: "Inicio", href: "/" },
@@ -20,6 +20,7 @@ const navigation = [
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
+  const pathname = usePathname();
 
   return (
     <header
@@ -36,13 +37,13 @@ export default function Header() {
           <Link
             href="/"
             className="group flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded-lg"
-            aria-label="AquaRuta - Volver al inicio"
+            aria-label="AquaRutaTech - Volver al inicio"
           >
             {/* Contenedor de la Imagen arreglado con 'relative' y 'aspect-square' para mantener proporción cuadrada */}
             <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-lg">
               <Img
                 src="/icons/icon-512x512.png"
-                alt="Logo de AquaRuta"
+                alt="Logo de AquaRutaTech"
                 fill
                 sizes="36px"
                 className="object-contain" /* object-cover y rounded-full aseguran el círculo perfecto */
@@ -60,31 +61,55 @@ export default function Header() {
             </div>
           </Link>
 
-          {/* Navegación Desktop - SEO: Etiquetas semánticas */}
-          <nav className="hidden items-center gap-8 md:flex" aria-label="Navegación principal">
-            {navigation.map((item) => (
-              <Link
-                key={item.name}
-                href={item.href}
-                className="text-sm font-medium text-[var(--color-muted)] transition-colors hover:text-[var(--color-primary)]"
-              >
-                {item.name}
-              </Link>
-            ))}
-          </nav>
+         {/* 1. Navegación Desktop: Animación de línea que se abre desde el centro */}
+<nav className="hidden items-center gap-6 md:flex" aria-label="Navegación principal">
+  {navigation.map((item) => {
+    const isActive = pathname === item.href;
 
-          {/* Botones de Acción Desktop */}
-          <div className="hidden items-center gap-4 md:flex">
+    return (
+      <Link
+        key={item.name}
+        href={item.href}
+        className={clsx(
+          "relative py-2 text-sm font-medium transition-colors duration-300 group",
+          
+          // Color de texto suave/activo
+          isActive
+            ? "text-sky-600 font-semibold"
+            : "text-[var(--color-muted)] hover:text-slate-900",
+          
+          // Pseudo-elemento para la raya inferior centrada
+          "after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:m-auto",
+          "after:h-[2px] after:w-full after:bg-sky-600 after:rounded-full",
+          "after:transition-transform after:duration-300 after:ease-out",
+          
+          // Animación: nace en 0 desde el centro y se abre a los lados
+          isActive
+            ? "after:scale-x-100"
+            : "after:scale-x-0 group-hover:scale-x-100"
+        )}
+      >
+        {item.name}
+      </Link>
+    );
+  })}
+</nav>
 
-            {/* Botón de Acción Desktop - Ahora único y destacado */}
-            <div className="hidden items-center md:flex">
-              <Button className="px-5 py-2.5 text-sm font-semibold">
-                <a href={"https://app.aquarutatech.com/login"} target="_blank" rel="noopener noreferrer">
-                  Ir a la Plataforma
-                </a>
-              </Button>
-            </div>
-          </div>
+{/* 2. Botón de Acción Desktop: Aquí SÍ usas tus buttonStyles */}
+<div className="hidden items-center md:flex">
+  <a
+    href="https://app.aquarutatech.com/login"
+    target="_blank"
+    rel="noopener noreferrer"
+    className={clsx(
+      buttonStyles.base,
+      buttonStyles.variants.primary,
+      "!rounded-lg !px-5 !py-2.5 text-sm font-semibold"
+    )}
+  >
+    Ir a la Plataforma
+  </a>
+</div>
 
           {/* Botón Menú Móvil (Hamburguesa) - UI/UX: Accesible con estados ARIA */}
           <button
@@ -142,11 +167,18 @@ export default function Header() {
 
           <div className="pt-4 flex flex-col gap-4">
 
-            <Button className="w-full h-11">
-              <a href={"https://app.aquarutatech.com/login"} target="_blank" rel="noopener noreferrer">
-                Plataforma
-              </a>
-            </Button>
+            <a
+              href="https://app.aquarutatech.com/login"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={clsx(
+                buttonStyles.base,
+                buttonStyles.variants.primary,
+                "Px-5 py-2.5 text-sm font-semibold"
+              )}
+            >
+              Ir a la Plataforma
+            </a>
           </div>
         </nav>
       </div>
