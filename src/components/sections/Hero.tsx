@@ -12,7 +12,7 @@ export default function Hero() {
         <div className="mx-auto max-w-4xl text-center">
 
           <Badge color="success">
-            Prueba gratis durante 14 días · Sin contratos
+            Prueba gratis durante 15 días · Sin contratos
           </Badge>
 
           <h1 className="mt-6 text-5xl font-bold tracking-tight text-[var(--color-foreground)] md:text-6xl">
